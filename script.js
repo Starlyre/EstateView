@@ -301,7 +301,7 @@ const PROPERTIES = [
       "Lipa Property/f64a8bb4-f652-4444-8a98-78b80c2b8ebc.jpeg",
     ],
     mapUrl: null,
-    contactPhone: "+63 956 871 5265 / +63 923 172 7350",
+    contactPhone: "+63 956 871 5265 / 0905-251-2661",
     summary:
       "263 sqm corner lot two-storey Floridian-inspired home in a 43-hectare gated Vista Land community. All furniture and appliances included.",
     description:
@@ -323,7 +323,7 @@ const PROPERTIES = [
       "Capital Gains Tax (CGT) shouldered by Seller; other transfer expenses by Buyer",
     ],
     viewingNote:
-      "For inquiries and private viewing appointments, contact +63 956 871 5265 or +63 923 172 7350.",
+      "For inquiries and private viewing appointments, contact +63 956 871 5265 or 0905-251-2661.",
   },
 ];
 
