@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EstateView PH — Direct Properties in Quezon City &amp; Batangas</title>
+  <meta name="description" content="Verified Philippine real estate listings in North Olympus Quezon City and Plantacion Meridienne Lipa City, Batangas. Direct inquiries and private viewings." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="EstateView PH Home">
+        <svg class="brand-mark" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M3 24V11.5L14 3L25 11.5V24H17.5V16H10.5V24H3Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+          <path d="M10.5 24H17.5" stroke="currentColor" stroke-width="1.75" />
+        </svg>
+        <span class="brand-name">EstateView <span class="brand-tag">PH</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#listings" class="nav-link">Listings</a>
+        <a href="#locations" class="nav-link">Locations</a>
+        <a href="#guide" class="nav-link">Buying Guide</a>
+        <button type="button" class="nav-link saved-nav-btn" id="navSavedBtn">
+          Saved <span class="saved-badge" id="savedCountBadge">0</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+639568715265" class="header-phone">0956-871-5265</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Book Viewing</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#listings" class="mobile-nav-link">Listings</a>
+      <a href="#locations" class="mobile-nav-link">Locations</a>
+      <a href="#guide" class="mobile-nav-link">Buying Guide</a>
+      <button type="button" class="mobile-nav-link mobile-saved-btn" id="mobileSavedBtn">Saved Properties</button>
+      <a href="tel:+639568715265" class="mobile-nav-link">Call 0956-871-5265</a>
+      <a href="#contact" class="btn btn-primary btn-block">Schedule Viewing</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/olympus-property.jpg" alt="Two-storey commercial-residential property along North Olympus Avenue, Quezon City" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Direct Philippine Property Listings</p>
+          <h1>Clean-title homes &amp; income properties in Quezon City and Batangas.</h1>
+          <p class="hero-subtitle">
+            Simple, transparent listings handled personally—complete with verified lot &amp; floor details, tax terms, and direct viewing schedules.
+          </p>
+        </div>
+
+        <!-- Quick Search Bar -->
+        <form class="search-bar" id="heroSearchForm" aria-label="Search Properties">
+          <div class="search-field">
+            <label for="searchInput">Location or Keyword</label>
+            <input type="text" id="searchInput" placeholder="North Olympus, Lipa, Commercial, Furnished..." autocomplete="off" />
+          </div>
+          <div class="search-field">
+            <label for="typeSelect">Property Type</label>
+            <select id="typeSelect">
+              <option value="all">All Properties</option>
+              <option value="Commercial-Residential">Commercial–Residential</option>
+              <option value="House & Lot">House &amp; Lot</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="priceSelect">Max Budget</label>
+            <select id="priceSelect">
+              <option value="all">Any Budget</option>
+              <option value="10000000">Up to ₱10M</option>
+              <option value="16500000">Up to ₱16.5M</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary search-submit">Find Property</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="metrics-strip" aria-label="Listing Standards">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <span class="metric-value">Clean Title</span>
+          <span class="metric-label">Ready for transfer &amp; updated RPT</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">CGT by Seller</span>
+          <span class="metric-label">Clear tax &amp; transfer breakdown</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">QC &amp; Lipa</span>
+          <span class="metric-label">Prime main-road &amp; gated locations</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">Direct Viewing</span>
+          <span class="metric-label">By appointment with valid ID</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section class="section listings-section" id="listings">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Available Now</p>
+            <h2>Featured Properties</h2>
+          </div>
+          <p class="section-desc">
+            Select a property to view the complete floor-by-floor details, payment terms, map pin, and viewing guidelines.
+          </p>
+        </div>
+
+        <!-- Filter & Sort Controls -->
+        <div class="controls-bar">
+          <div class="filter-pills" role="group" aria-label="Filter by Property Type">
+            <button type="button" class="pill active" data-filter="all">All</button>
+            <button type="button" class="pill" data-filter="Commercial-Residential">Commercial–Residential</button>
+            <button type="button" class="pill" data-filter="House & Lot">House &amp; Lot</button>
+            <button type="button" class="pill pill-saved" id="savedFilterBtn" data-saved-only="false">
+              Saved (<span id="savedPillCount">0</span>)
+            </button>
+          </div>
+
+          <div class="sort-wrap">
+            <label for="sortSelect" class="sr-only">Sort listings</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="lot-desc">Lot Area: Largest First</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Results Status -->
+        <div class="results-meta">
+          <p id="resultsSummary">Showing 2 properties</p>
+          <button type="button" class="text-btn" id="resetFiltersBtn" hidden>Reset filters</button>
+        </div>
+
+        <!-- Listings Grid -->
+        <div class="listings-grid" id="listingsGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No properties match your current filter</h3>
+          <p>Try clearing the search box or resetting your budget filter.</p>
+          <button type="button" class="btn btn-outline" id="emptyResetBtn">Show All Properties</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="section neighborhoods-section" id="locations">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Areas Covered</p>
+            <h2>Property Locations</h2>
+          </div>
+          <p class="section-desc">
+            Click a location below to filter the listing in that area.
+          </p>
+        </div>
+
+        <div class="neighborhoods-grid locations-two-col">
+          <button type="button" class="neighborhood-card" data-region="Quezon City">
+            <span class="neighborhood-tag">Metro Manila &bull; Non-Flood</span>
+            <h3>North Olympus, Quezon City</h3>
+            <p>Main-road commercial–residential access near S&amp;R, Landers, Ayala Fairview Terraces, and SM Fairview.</p>
+          </button>
+          <button type="button" class="neighborhood-card" data-region="Lipa">
+            <span class="neighborhood-tag">Batangas &bull; Gated Community</span>
+            <h3>Plantacion Meridienne, Lipa City</h3>
+            <p>43-hectare Floridian-inspired Vista Land community with cool climate, clubhouse, pool, and STAR Tollway access.</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buying Guide Section -->
+    <section class="section advisory-section" id="guide">
+      <div class="container advisory-layout">
+        <div class="advisory-intro">
+          <p class="eyebrow">Simple &amp; Transparent</p>
+          <h2>How viewing &amp; transfer works.</h2>
+          <p>
+            No complicated runaround. Every listing includes clear tax responsibilities, title status, and direct contact numbers so you can evaluate with confidence.
+          </p>
+          <a href="#contact" class="btn btn-outline">Inquire Now</a>
+        </div>
+
+        <div class="advisory-pillars">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Schedule &amp; ID Verification</h3>
+            <p>Book a viewing slot by phone or via the form below. For security, please present a valid government-issued ID prior to property entry.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Clear Tax &amp; Title Terms</h3>
+            <p>Both properties carry Clean Titles. Capital Gains Tax (CGT) is shouldered by the seller; DST, transfer tax, and registration fees are by the buyer.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Direct Closing Support</h3>
+            <p>Coordinate directly on payment terms, document inspection, and turnover of keys, appliances, or commercial spaces.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private Tour Booking Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-card">
+        <div class="contact-info">
+          <p class="eyebrow">Inquiries &amp; Viewing</p>
+          <h2>Book a property viewing.</h2>
+          <p>
+            Send your preferred schedule below or reach out directly via call/SMS/Viber for faster coordination.
+          </p>
+          <ul class="contact-details">
+            <li><strong>Mobile / SMS:</strong> <a href="tel:+639568715265">0956-871-5265</a> (+63 956 871 5265)</li>
+            <li><strong>Alternate Line:</strong> <a href="tel:+639231727350">+63 923 172 7350</a></li>
+            <li><strong>Areas:</strong> North Olympus QC &amp; Lipa City, Batangas</li>
+            <li><strong>Reminder:</strong> Valid government ID required for viewing</li>
+          </ul>
+        </div>
+
+        <form class="tour-form" id="tourForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="tourName">Full Name</label>
+              <input type="text" id="tourName" required placeholder="Juan Dela Cruz" />
+            </div>
+            <div class="form-group">
+              <label for="tourPhone">Mobile Number</label>
+              <input type="tel" id="tourPhone" required placeholder="09XX-XXX-XXXX" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="tourProperty">Property of Interest</label>
+              <select id="tourProperty" required>
+                <!-- Populated by script.js -->
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="tourDate">Preferred Viewing Date</label>
+              <input type="date" id="tourDate" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="tourNotes">Message / Questions (Optional)</label>
+            <textarea id="tourNotes" rows="3" placeholder="Preferred time, direct buyer inquiry, or questions about the title/terms..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Request Viewing Schedule</button>
+
+          <div class="form-confirmation" id="formConfirmation" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <svg class="brand-mark" width="22" height="22" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M3 24V11.5L14 3L25 11.5V24H17.5V16H10.5V24H3Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" />
+          </svg>
+          <span class="brand-name">EstateView PH</span>
+        </a>
+        <p>Direct Philippine real estate listings &mdash; Quezon City &amp; Batangas.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#listings">Listings</a>
+        <a href="#locations">Locations</a>
+        <a href="#guide">Buying Guide</a>
+        <a href="#contact">Book Viewing</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="yearSpan">2026</span> EstateView PH. Inquiries: 0956-871-5265</p>
+    </div>
+  </footer>
+
+  <!-- Property Detail Modal -->
+  <div class="modal-backdrop" id="propertyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close property details">&times;</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
