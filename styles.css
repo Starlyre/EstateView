@@ -733,6 +733,12 @@ h2 {
   gap: 1.5rem;
 }
 
+.locations-three-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
 .neighborhood-card {
   text-align: left;
   padding: 1.75rem;
@@ -1110,6 +1116,7 @@ h2 {
 
   .listings-grid,
   .locations-two-col,
+  .locations-three-col,
   .form-row,
   .modal-specs-grid,
   .modal-sections-grid,

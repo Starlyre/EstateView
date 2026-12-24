@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EstateView PH — Direct Properties in Quezon City &amp; Batangas</title>
-  <meta name="description" content="Verified Philippine real estate listings in North Olympus Quezon City and Plantacion Meridienne Lipa City, Batangas. Direct inquiries and private viewings." />
+  <title>EstateView PH — Direct Properties by Brenda Tuazon</title>
+  <meta name="description" content="Verified Philippine real estate listings in Quezon City, Caloocan City, and Lipa City, Batangas. Direct inquiries and scheduled viewings." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -62,10 +62,10 @@
 
       <div class="container hero-content">
         <div class="hero-copy">
-          <p class="eyebrow">Direct Philippine Property Listings</p>
-          <h1>Clean-title homes &amp; income properties in Quezon City and Batangas.</h1>
+          <p class="eyebrow">Direct Philippine Property Listings &bull; Brenda Tuazon</p>
+          <h1>Clean-title homes, lots &amp; income properties in Metro Manila and Batangas.</h1>
           <p class="hero-subtitle">
-            Simple, transparent listings handled personally—complete with verified lot &amp; floor details, tax terms, and direct viewing schedules.
+            Simple, transparent listings in Quezon City, Caloocan, and Lipa City—complete with verified lot &amp; floor details, tax terms, and direct viewing schedules.
           </p>
         </div>
 
@@ -73,7 +73,7 @@
         <form class="search-bar" id="heroSearchForm" aria-label="Search Properties">
           <div class="search-field">
             <label for="searchInput">Location or Keyword</label>
-            <input type="text" id="searchInput" placeholder="North Olympus, Lipa, Commercial, Furnished..." autocomplete="off" />
+            <input type="text" id="searchInput" placeholder="Amparo, Pamahay, Olympus, Lipa..." autocomplete="off" />
           </div>
           <div class="search-field">
             <label for="typeSelect">Property Type</label>
@@ -81,14 +81,16 @@
               <option value="all">All Properties</option>
               <option value="Commercial-Residential">Commercial–Residential</option>
               <option value="House & Lot">House &amp; Lot</option>
+              <option value="Residential Lot">Residential Lot</option>
             </select>
           </div>
           <div class="search-field">
             <label for="priceSelect">Max Budget</label>
             <select id="priceSelect">
               <option value="all">Any Budget</option>
+              <option value="7500000">Up to ₱7.5M</option>
               <option value="10000000">Up to ₱10M</option>
-              <option value="16500000">Up to ₱16.5M</option>
+              <option value="18000000">Up to ₱18M</option>
             </select>
           </div>
           <button type="submit" class="btn btn-primary search-submit">Find Property</button>
@@ -108,12 +110,12 @@
           <span class="metric-label">Clear tax &amp; transfer breakdown</span>
         </div>
         <div class="metric-item">
-          <span class="metric-value">QC &amp; Lipa</span>
-          <span class="metric-label">Prime main-road &amp; gated locations</span>
+          <span class="metric-value">QC, Caloocan &amp; Lipa</span>
+          <span class="metric-label">Main-road, MRT-7 &amp; gated locations</span>
         </div>
         <div class="metric-item">
-          <span class="metric-value">Direct Viewing</span>
-          <span class="metric-label">By appointment with valid ID</span>
+          <span class="metric-value">By Appointment</span>
+          <span class="metric-label">Direct buyers &amp; valid ID required</span>
         </div>
       </div>
     </section>
@@ -127,7 +129,7 @@
             <h2>Featured Properties</h2>
           </div>
           <p class="section-desc">
-            Select a property to view the complete floor-by-floor details, payment terms, map pin, and viewing guidelines.
+            Select a property to view full specifications, floor/lot details, payment terms, and viewing guidelines.
           </p>
         </div>
 
@@ -137,6 +139,7 @@
             <button type="button" class="pill active" data-filter="all">All</button>
             <button type="button" class="pill" data-filter="Commercial-Residential">Commercial–Residential</button>
             <button type="button" class="pill" data-filter="House & Lot">House &amp; Lot</button>
+            <button type="button" class="pill" data-filter="Residential Lot">Residential Lot</button>
             <button type="button" class="pill pill-saved" id="savedFilterBtn" data-saved-only="false">
               Saved (<span id="savedPillCount">0</span>)
             </button>
@@ -155,7 +158,7 @@
 
         <!-- Results Status -->
         <div class="results-meta">
-          <p id="resultsSummary">Showing 2 properties</p>
+          <p id="resultsSummary">Showing 4 properties</p>
           <button type="button" class="text-btn" id="resetFiltersBtn" hidden>Reset filters</button>
         </div>
 
@@ -182,19 +185,24 @@
             <h2>Property Locations</h2>
           </div>
           <p class="section-desc">
-            Click a location below to filter the listing in that area.
+            Click a location below to filter listings in that area.
           </p>
         </div>
 
-        <div class="neighborhoods-grid locations-two-col">
+        <div class="neighborhoods-grid locations-three-col">
           <button type="button" class="neighborhood-card" data-region="Quezon City">
+            <span class="neighborhood-tag">Metro Manila &bull; Fairview Area</span>
+            <h3>Quezon City (North Olympus &amp; Pasong Putik)</h3>
+            <p>Main-road commercial–residential and 3-storey corner homes near SM Fairview, Ayala Terraces, and MRT-7.</p>
+          </button>
+          <button type="button" class="neighborhood-card" data-region="Caloocan">
             <span class="neighborhood-tag">Metro Manila &bull; Non-Flood</span>
-            <h3>North Olympus, Quezon City</h3>
-            <p>Main-road commercial–residential access near S&amp;R, Landers, Ayala Fairview Terraces, and SM Fairview.</p>
+            <h3>Caloocan City (Amparo Subdivision)</h3>
+            <p>Wide-frontage 481 sqm residential lot near MRT-7, Quirino Highway, Commonwealth Ave, and SM Fairview.</p>
           </button>
           <button type="button" class="neighborhood-card" data-region="Lipa">
             <span class="neighborhood-tag">Batangas &bull; Gated Community</span>
-            <h3>Plantacion Meridienne, Lipa City</h3>
+            <h3>Lipa City (Plantacion Meridienne)</h3>
             <p>43-hectare Floridian-inspired Vista Land community with cool climate, clubhouse, pool, and STAR Tollway access.</p>
           </button>
         </div>
@@ -216,18 +224,18 @@
         <div class="advisory-pillars">
           <article class="pillar-card">
             <span class="pillar-num">01</span>
-            <h3>Schedule &amp; ID Verification</h3>
-            <p>Book a viewing slot by phone or via the form below. For security, please present a valid government-issued ID prior to property entry.</p>
+            <h3>Appointment &amp; ID Verification</h3>
+            <p>Viewings are strictly by appointment. Please present a valid government-issued ID prior to property entry; walk-ins are not accommodated.</p>
           </article>
           <article class="pillar-card">
             <span class="pillar-num">02</span>
             <h3>Clear Tax &amp; Title Terms</h3>
-            <p>Both properties carry Clean Titles. Capital Gains Tax (CGT) is shouldered by the seller; DST, transfer tax, and registration fees are by the buyer.</p>
+            <p>All properties carry Clean Titles. Capital Gains Tax (CGT) is shouldered by the seller; DST, transfer tax, and registration fees are by the buyer.</p>
           </article>
           <article class="pillar-card">
             <span class="pillar-num">03</span>
             <h3>Direct Closing Support</h3>
-            <p>Coordinate directly on payment terms, document inspection, and turnover of keys, appliances, or commercial spaces.</p>
+            <p>Coordinate directly with Brenda Tuazon on cash/one-time payment terms, document inspection, and turnover.</p>
           </article>
         </div>
       </div>
@@ -240,13 +248,14 @@
           <p class="eyebrow">Inquiries &amp; Viewing</p>
           <h2>Book a property viewing.</h2>
           <p>
-            Send your preferred schedule below or reach out directly via call/SMS/Viber for faster coordination.
+            Send your preferred schedule below or contact <strong>Brenda Tuazon</strong> directly via call or SMS for faster coordination.
           </p>
           <ul class="contact-details">
-            <li><strong>Mobile / SMS:</strong> <a href="tel:+639568715265">0956-871-5265</a> (+63 956 871 5265)</li>
-            <li><strong>Alternate Line:</strong> <a href="tel:+639231727350">+63 923 172 7350</a></li>
-            <li><strong>Areas:</strong> North Olympus QC &amp; Lipa City, Batangas</li>
-            <li><strong>Reminder:</strong> Valid government ID required for viewing</li>
+            <li><strong>Contact Person:</strong> Brenda Tuazon</li>
+            <li><strong>Primary Mobile:</strong> <a href="tel:+639568715265">0956-871-5265</a></li>
+            <li><strong>Secondary Mobile:</strong> <a href="tel:+639052512661">0905-251-2661</a></li>
+            <li><strong>Lipa Line:</strong> <a href="tel:+639231727350">+63 923 172 7350</a></li>
+            <li><strong>Reminder:</strong> Direct buyers only &bull; Valid gov&rsquo;t ID required</li>
           </ul>
         </div>
 
@@ -298,7 +307,7 @@
           </svg>
           <span class="brand-name">EstateView PH</span>
         </a>
-        <p>Direct Philippine real estate listings &mdash; Quezon City &amp; Batangas.</p>
+        <p>Direct Philippine real estate listings &mdash; Quezon City, Caloocan &amp; Batangas.</p>
       </div>
 
       <div class="footer-links">
@@ -308,7 +317,7 @@
         <a href="#contact">Book Viewing</a>
       </div>
 
-      <p class="footer-copy">&copy; <span id="yearSpan">2026</span> EstateView PH. Inquiries: 0956-871-5265</p>
+      <p class="footer-copy">&copy; <span id="yearSpan">2026</span> Brenda Tuazon &bull; 0956-871-5265 / 0905-251-2661</p>
     </div>
   </footer>
 

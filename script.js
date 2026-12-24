@@ -15,7 +15,8 @@ const PROPERTIES = [
     oldPrice: 18000000,
     priceNote: "Cash Payment Only",
     lotSqm: 150,
-    floorSqm: 250,
+    areaLabel: "Floor Area",
+    areaValue: "Approx. 250 sqm",
     specLabel1: "Year Built",
     specValue1: "2015",
     specLabel2: "Parking",
@@ -45,7 +46,93 @@ const PROPERTIES = [
       "One-time cash payment only (no bank financing or installment)",
     ],
     viewingNote:
-      "Viewing Guidelines: Direct buyers only (no viewing for brokers or agents). Valid government-issued ID required prior to viewing for security purposes.",
+      "Direct buyers only (no viewing for brokers or agents). Valid government-issued ID required prior to viewing for security purposes. Call 0956-871-5265.",
+  },
+  {
+    id: "pamahay-homes-qc",
+    title: "Prime 3-Storey Corner House — Pamahay Homes",
+    location: "Pamahay Homes, Pasong Putik, Quezon City",
+    region: "Quezon City",
+    type: "House & Lot",
+    badge: "Save ₱4.5M",
+    badgeClass: "reduced",
+    price: 17500000,
+    oldPrice: 22000000,
+    priceNote: "Non-Nego • One-Time Payment",
+    lotSqm: 181,
+    areaLabel: "Floor Area",
+    areaValue: "480 sqm",
+    specLabel1: "Bedrooms / T&B",
+    specValue1: "6 Beds + Maid/Office • 5 T&B",
+    specLabel2: "Garage & Extras",
+    specValue2: "2-Car Garage • Jacuzzi",
+    image: "assets/pamahay-house.jpg",
+    mapUrl: null,
+    contactPhone: "0956-871-5265 / 0905-251-2661",
+    summary:
+      "Well-maintained 3-storey corner home (~8 years old) with 6 bedrooms, maid's & office rooms, 5 T&B, jacuzzi, and CCTV lines beside Bloomfields.",
+    description:
+      "Spacious three-level corner home in the peaceful and high-security community of Pamahay Homes, Pasong Putik, Quezon City. Owner relocating abroad—priced aggressively for serious direct buyers ready to transact.",
+    breakdownLeftTitle: "Property Features",
+    breakdownLeft: [
+      "181 sqm corner lot with 480 sqm floor area (including outdoor spaces)",
+      "6 Bedrooms + 1 Maid's Room + 1 Office/Storage Room",
+      "5 Toilet & Bath and 2-Car Garage",
+      "Jacuzzi included & CCTV-Ready (lines installed)",
+      "Approx. 8 years old, quiet & high-security neighborhood",
+    ],
+    breakdownRightTitle: "Prime Location & Terms",
+    breakdownRight: [
+      "2-min drive / walking distance to Ayala Terraces Fairview, SM Fairview & Robinsons",
+      "Walking distance to upcoming MRT-7 Station; beside Bloomfields Subdivision",
+      "Clean Title & Updated Real Property Tax",
+      "Capital Gains Tax (CGT) by Seller; all transfer-related fees by Buyer",
+      "One-Time Payment (Non-negotiable due to ₱4.5M price reduction)",
+    ],
+    viewingNote:
+      "Strictly by appointment only—walk-ins and unverified inquiries will not be accommodated. Contact Brenda Tuazon at 0956-871-5265 or 0905-251-2661.",
+  },
+  {
+    id: "amparo-lot-caloocan",
+    title: "Prime Residential Lot — Amparo Subdivision",
+    location: "Tibeg Street, Amparo Subdivision, Brgy. 179, Caloocan City",
+    region: "Caloocan",
+    type: "Residential Lot",
+    badge: "₱14,500 / sqm",
+    badgeClass: "reduced",
+    price: 6974500,
+    oldPrice: 7696000,
+    priceNote: "Cash Sale Only",
+    lotSqm: 481,
+    areaLabel: "Frontage",
+    areaValue: "18.1 meters",
+    specLabel1: "Lot Shape",
+    specValue1: "Regular • Non-Flood",
+    specLabel2: "Sale Unit",
+    specValue2: "Whole 481 sqm Lot",
+    image: "assets/amparo-lot.jpg",
+    mapUrl: null,
+    contactPhone: "0956-871-5265 / 0905-251-2661",
+    summary:
+      "481 sqm regular-shaped residential lot with wide 18.1m frontage in a non-flood area near MRT-7, SM Fairview, and Quirino Highway. Save ₱721,500.",
+    description:
+      "Reduced from ₱16,000/sqm to only ₱14,500/sqm—one of the best-priced large residential lots (400 sqm+ category) in Amparo Subdivision. Ideal for a spacious dream home or multi-unit residential development.",
+    breakdownLeftTitle: "Lot & Location Highlights",
+    breakdownLeft: [
+      "481 sqm regular-shaped lot with wide 18.1-meter frontage",
+      "Non-flood, peaceful, and established residential neighborhood",
+      "Near MRT-7 Station & minutes from SM Fairview, schools, churches & hospitals",
+      "Convenient access to Quirino Highway and Commonwealth Avenue",
+    ],
+    breakdownRightTitle: "Terms & Viewing Policy",
+    breakdownRight: [
+      "Clean Transfer Certificate of Title (TCT) — ready for transfer",
+      "CGT shouldered by Seller; transfer expenses only by Buyer",
+      "Sold as one whole lot (481 sqm) only — no partial/subdivision sales",
+      "Cash sale or equivalent funds only (no bank financing/loans)",
+    ],
+    viewingNote:
+      "Direct buyers only—brokers, agents, and intermediaries are respectfully requested to refrain from inquiring or viewing. Call 0956-871-5265 or 0905-251-2661.",
   },
   {
     id: "plantacion-meridienne-lipa",
@@ -59,7 +146,8 @@ const PROPERTIES = [
     oldPrice: null,
     priceNote: "Negotiable",
     lotSqm: 263,
-    floorSqm: 160,
+    areaLabel: "Floor Area",
+    areaValue: "Approx. 160 sqm",
     specLabel1: "Bedrooms / T&B",
     specValue1: "4 Beds • 2 T&B",
     specLabel2: "Garage",
@@ -251,7 +339,7 @@ function renderListings() {
             <div class="card-specs">
               <span>Lot: ${item.lotSqm} sqm</span>
               <span>&bull;</span>
-              <span>Floor: ~${item.floorSqm} sqm</span>
+              <span>${item.areaLabel}: ${item.areaValue}</span>
               <span>&bull;</span>
               <span>${item.specValue2}</span>
             </div>
@@ -302,8 +390,8 @@ function openPropertyModal(propertyId) {
           <strong>${item.lotSqm} sqm</strong>
         </div>
         <div class="modal-spec">
-          <span>Floor Area</span>
-          <strong>Approx. ${item.floorSqm} sqm</strong>
+          <span>${item.areaLabel}</span>
+          <strong>${item.areaValue}</strong>
         </div>
         <div class="modal-spec">
           <span>${item.specLabel1}</span>
@@ -510,7 +598,7 @@ tourForm.addEventListener("submit", (e) => {
   formConfirmation.hidden = false;
   formConfirmation.innerHTML = `
     <strong>Viewing request noted, ${name}.</strong><br />
-    We have logged your request for <em>${selectedOption}</em> on <strong>${date}</strong> (${phone}). For immediate confirmation, you may also text or call <strong>0956-871-5265</strong>.
+    We have logged your request for <em>${selectedOption}</em> on <strong>${date}</strong> (${phone}). For immediate confirmation, please text or call <strong>Brenda Tuazon</strong> at <strong>0956-871-5265</strong> or <strong>0905-251-2661</strong>.
   `;
   tourForm.reset();
   initTourForm();
