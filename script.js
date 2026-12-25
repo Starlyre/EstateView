@@ -21,9 +21,9 @@ const PROPERTIES = [
     specValue1: "2015",
     specLabel2: "Parking",
     specValue2: "Up to 3 Vehicles",
-    image: "Olympus Property/PRIMARY THUMBNAIL PICTURE.jpeg",
+    image: "Olympus Property/NEW THUMBNAIL FOR OLYMPUS.jpeg",
     gallery: [
-      "Olympus Property/PRIMARY THUMBNAIL PICTURE.jpeg",
+      "Olympus Property/NEW THUMBNAIL FOR OLYMPUS.jpeg",
       "Olympus Property/2a37f8e2-933e-4685-a428-a0ac94f5f382.jpeg",
       "Olympus Property/098009ea-4c0b-4076-9a40-02e304dbca40.jpeg",
       "Olympus Property/163ac5bc-e46e-4c95-9969-3cf8bf8bd941.jpeg",
